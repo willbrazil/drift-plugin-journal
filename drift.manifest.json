@@ -1,0 +1,27 @@
+{
+  "name": "daily-journal",
+  "displayName": "Daily Journal",
+  "version": "0.2.0",
+  "description": "End-of-day journaling plugin. Summarizes your workstreams and prompts for reflections.",
+  "author": "Will Brazil",
+  "type": "plugin",
+  "canvases": {
+    "nav-sidebar": {
+      "component": "components/NavSection.tsx",
+      "label": "Journal",
+      "icon": "book-open",
+      "priority": 70
+    },
+    "drawer": {
+      "component": "components/PluginDrawer.tsx",
+      "label": "Journal Entry",
+      "icon": "book-open"
+    }
+  },
+  "store": {
+    "keywords": ["journal", "reflection", "daily", "notes"],
+    "icon": "book-open",
+    "category": "productivity",
+    "driftCompat": ">=0.8.0"
+  }
+}
